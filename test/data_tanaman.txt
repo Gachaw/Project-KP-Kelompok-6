@@ -1,0 +1,3 @@
+201|Tomat|Sayuran|kg|6000.00|300.00|Tomat segar lahan utama
+202|Padi IR64|Padi|kg|12000.00|150.00|Gabah kering giling
+203|Jagung Manis|Palawija|kg|5500.00|40.00|Jagung hibrida

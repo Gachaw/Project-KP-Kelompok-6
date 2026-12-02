@@ -1,0 +1,2 @@
+1|1|201|Pasar Induk Kota|Pasar Sejahtera|02-11-2026|200.00|50000.00|3|0
+2|2|202|Gudang Koperasi|Koperasi Tani|04-11-2026|50.00|30000.00|2|0
